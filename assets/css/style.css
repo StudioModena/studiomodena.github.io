@@ -425,3 +425,53 @@ main{counter-reset:sez}
 @keyframes nebbia{from{transform:translateX(-3%)}to{transform:translateX(3%)}}
 @media (prefers-reduced-motion:reduce){.tavola .tr,.quota-h path,.quota-line path{stroke-dasharray:none!important;stroke-dashoffset:0!important;animation:none!important}.section-head::after{transform:none!important}.tile::before,.card .more,.linkfreccia{transition:none}}
 @media print{.tavola,.quota-line,.quota-h{display:none}}
+
+/* ===== v4 ===== */
+/* Icona WhatsApp (disegnata da noi): fumetto con coda + cornetta piena, centrata e allineata al testo */
+svg.ico-wa{display:block;overflow:visible;flex:none}
+svg.ico-wa .wa-b{fill:none;stroke:currentColor;stroke-width:2.3;stroke-linejoin:round;stroke-linecap:round}
+svg.ico-wa .wa-h{fill:currentColor;stroke:none}
+.btn svg.ico-wa,.btn-whatsapp svg.ico-wa{width:1.3em;height:1.3em;margin:-.1em 0}
+.contact-list > li > svg.ico-wa{width:28px;height:28px;color:var(--bosco);margin-top:.15rem}
+.anim .draw-on-view svg.ico-wa path{stroke-dasharray:none;stroke-dashoffset:0}
+/* Home: tavola v4 (simbolo in pianta + schede contabilita' e perizie) */
+.tavola.tavola-v4{width:min(35vw,450px);top:clamp(1.6rem,4vw,3rem)}
+.tavola .t-int{stroke:var(--bosco);opacity:.75}
+.tavola .t-scheda{stroke:var(--testo-soft)}
+.tavola .t-nord{stroke:var(--testo-soft)}
+.tavola .lente{transform-box:fill-box;transform-origin:center}
+.anim .tavola .lente{animation:lente 7s ease-in-out 3s infinite}
+@keyframes lente{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,22px)}}
+@media (max-width:1240px){.tavola.tavola-v4{width:min(38vw,420px);opacity:.32}}
+/* Carosello compagnie */
+.carosello{position:relative}
+.car-ctrl{display:flex;gap:.6rem;justify-content:flex-end;margin-bottom:1rem}
+.car-statico .car-ctrl{display:none}
+.car-btn{width:48px;height:48px;border-radius:50%;border:2px solid var(--bosco);background:#fff;color:var(--bosco);font:inherit;font-size:1.2rem;font-weight:800;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.car-btn:hover{background:var(--bosco);color:#fff}
+.car-vista{overflow-x:auto;scrollbar-width:none;border-radius:var(--raggio);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%)}
+.car-statico .car-vista{-webkit-mask-image:none;mask-image:none}
+.car-vista::-webkit-scrollbar{display:none}
+.car-vista:focus-visible{outline:3px solid var(--rame);outline-offset:4px}
+.car-lista{list-style:none;margin:0;padding:.3rem 0;display:flex;gap:1.2rem;width:max-content}
+.car-item{flex:0 0 auto;width:clamp(250px,30vw,360px);min-height:200px;background:#fff;border:1px solid var(--bordo);border-radius:var(--raggio);padding:1.6rem 1.7rem;display:flex;flex-direction:column;gap:.5rem;position:relative}
+.car-item::before{content:"";position:absolute;left:1.7rem;top:0;width:3rem;height:4px;background:var(--cotto)}
+.car-tag{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--rame)}
+.car-nome{font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.15;color:var(--bosco);letter-spacing:-.02em}
+.car-nota{color:var(--testo-soft);font-size:1rem}
+.car-privati{background:var(--bosco);border-color:var(--bosco)}
+.car-privati .car-tag{color:var(--sabbia)}.car-privati .car-nome{color:#fff}.car-privati .car-nota{color:var(--chiaro-su-scuro)}
+.car-link{margin-top:auto;color:#fff;font-weight:800;text-decoration:none}
+.car-link:hover{text-decoration:underline}
+.car-privati :focus-visible{outline-color:var(--sabbia)}
+/* Notizie */
+.post-meta{display:flex;flex-wrap:wrap;gap:.4rem}
+.post-meta .tag{margin-bottom:0}
+.tag.social{background:var(--salvia-chiaro);color:var(--bosco)}
+.post-date{font-size:.9rem;color:var(--testo-soft);margin:.7rem 0 .2rem;font-weight:700}
+.post-links{margin-top:auto;display:flex;flex-direction:column;gap:.35rem}
+.social-box{display:grid;gap:1.2rem 2rem;align-items:center;background:#fff;border:1px solid var(--bordo);border-radius:var(--raggio);padding:clamp(1.6rem,3vw,2.4rem)}
+.social-box h2{font-size:clamp(1.6rem,3.2vw,2.3rem);margin-bottom:.3em}
+.social-box p{margin:0;color:var(--testo-soft)}
+@media (min-width:860px){.social-box{grid-template-columns:1fr auto}}
+@media (prefers-reduced-motion:reduce){.tavola .lente{animation:none!important}}
