@@ -475,3 +475,11 @@ svg.ico-wa .wa-h{fill:currentColor;stroke:none}
 .social-box p{margin:0;color:var(--testo-soft)}
 @media (min-width:860px){.social-box{grid-template-columns:1fr auto}}
 @media (prefers-reduced-motion:reduce){.tavola .lente{animation:none!important}}
+
+/* v6: seconda sede */
+.sedi-cenno{margin-top:1rem;font-weight:700}
+.contact-list li.sede2{align-items:flex-start}
+.sede2-nota{margin:.4rem 0 .3rem;font-weight:700}
+.sede2 .cta-row{margin-top:.8rem;flex-wrap:wrap;gap:.8rem;align-items:center}
+.sede2 .map-link a{font-weight:700}
+.site-footer .sedi-cenno{margin:0;font-weight:600}

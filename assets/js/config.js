@@ -17,5 +17,5 @@ window.STUDIO_CONFIG = {
     "weekend": "Sabato e domenica: chiuso",
     "chiusureSpeciali": ["8 dicembre", "25 dicembre", "26 dicembre", "1 gennaio", "6 gennaio"]
   },
-  "comuni": ["Costigliole Saluzzo", "Saluzzo", "Cuneo", "Fossano", "Savigliano", "Centallo"]
+  "comuni": ["Costigliole Saluzzo", "Saluzzo", "Cuneo", "Fossano", "Savigliano", "Centallo", "Sampeyre"]
 };
