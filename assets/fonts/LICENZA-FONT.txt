@@ -1,0 +1,3 @@
+Font Urbanist - Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)
+Licenza: SIL Open Font License, Version 1.1 - https://scripts.sil.org/OFL
+(indicazione letta dai metadati del file del font)
